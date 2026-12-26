@@ -1,0 +1,2 @@
+# Security Policy
+The current 1.x release is supported. Report vulnerabilities privately via GitHub's private vulnerability reporting feature if enabled by the repository owner. Otherwise contact ROT4 through its official website, https://rot4.com.eg. Include version, impact, and reproducible steps with sensitive information redacted. Do not submit credentials, private email headers, or unpublished customer domains in public issues. Avoid testing third-party infrastructure beyond authorized public DNS review.
